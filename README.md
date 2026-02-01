@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 👯 I’m looking to collaborate on ML projects<br>
 - 🤔 I’m looking for help with GenAI<br>
 - 💬 Ask me about c,c++,java.python,linux<br>
-- 📫 How to reach me: <br>
+- 📫 How to reach me: https://www.linkedin.com/in/aditya-khatri-42774b2a6 <br>
 - ⚡ Fun fact: I am here to create every area my own arena.<br>
 
 ## 🌐 Socials:
@@ -54,15 +54,15 @@ Here are some ideas to get you started:
 </div>
 
 ## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bag7-7bag&theme=transparent&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=bag7-7bag&theme=transparent&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bag7-7bag&theme=transparent&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+![](https://github-readme-stats.vercel.app/api?username=Aditya-Khatri-7&theme=transparent&hide_border=false&include_all_commits=true&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=Aditya-Khatri-7&theme=transparent&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya-Khatri-7&theme=transparent&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 
 
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bag7-7bag&theme=ambient_gradient&no-frame=false&no-bg=false&margin-w=4)
+![](https://github-profile-trophy.vercel.app/?username=Aditya-Khatri-7&theme=ambient_gradient&no-frame=false&no-bg=false&margin-w=4)
 
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
@@ -72,9 +72,9 @@ Here are some ideas to get you started:
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=gruvbox)
 
 ### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=bag7-7bag&limit=5&theme=ambient_gradient&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=Aditya-Khatri-7&limit=4&theme=ambient_gradient&combine_all_yearly_contributions=true)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=bag7-7bag&icon=4&color=13)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=Aditya-Khatri-7&icon=3&color=13)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
